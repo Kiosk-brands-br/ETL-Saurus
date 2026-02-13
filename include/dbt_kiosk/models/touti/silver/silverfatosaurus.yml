@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: silverfatosaurus
+    description: "Silver baseada na staging stg_relfatos com normalização de kits por faixa (cutover 2026-02-01)."
+
+    columns:
+      - name: rel_idprod
+        tests:
+          - not_null
+          - unique
+
+      - name: rel_dhemi
+        tests:
+          - not_null
+
+      - name: rel_tpmov
+        tests:
+          - accepted_values:
+              arguments:
+                values: [20, 40, 70]
+

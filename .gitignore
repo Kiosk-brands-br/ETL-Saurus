@@ -1,0 +1,38 @@
+# Git
+.git
+
+# Environment
+.env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# Airflow local
+airflow.db
+airflow.cfg
+airflow-webserver.pid
+webserver_config.py
+
+# Astro
+.astro/
+
+# Logs
+logs/
+*.log
+
+# DBT artifacts
+target/
+dbt_packages/
+include/dbt_kiosk/target/
+include/dbt_kiosk/logs/
+
+# IDE
+.vscode/
+.idea/

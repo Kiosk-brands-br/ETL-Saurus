@@ -1,0 +1,32 @@
+dbt_kiosk:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: 192.168.14.10
+      port: 5433
+      user: dados.touti
+      password: Touti
+      dbname: postgres
+      schema: elt_silver
+      threads: 4
+
+    amavia:
+      type: postgres
+      host: 192.168.14.10
+      port: 5433
+      user: dados.touti
+      password: Touti
+      dbname: postgres_amavia
+      schema: elt_silver
+      threads: 4
+
+    "yes":
+      type: postgres
+      host: 192.168.14.10
+      port: 5433
+      user: dados.touti
+      password: Touti
+      dbname: postgres_yes
+      schema: elt_silver
+      threads: 4

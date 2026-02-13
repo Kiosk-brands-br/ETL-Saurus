@@ -1,0 +1,95 @@
+# This file allows you to configure Airflow Connections, Pools, and Variables in a single place for local development only.
+# NOTE: json dicts can be added to the conn_extra field as yaml key value pairs. See the example below.
+
+# For more information, refer to our docs: https://www.astronomer.io/docs/astro/cli/develop-project#configure-airflow_settingsyaml-local-development-only
+# For questions, reach out to: https://support.astronomer.io
+# For issues create an issue ticket here: https://github.com/astronomer/astro-cli/issues
+
+airflow:
+  connections:
+    - conn_id: sqlserver_saurus
+      conn_type: odbc
+      conn_extra:
+        odbc_connect: >
+          Driver={ODBC Driver 17 for SQL Server};
+          Server=tcp:191.234.202.14,14333;
+          Database=dbsaurus_touticosmetics;
+          UID=touti.dados2;
+          PWD=Tout1@dados2;
+          Encrypt=no;
+          TrustServerCertificate=yes;
+          Connection Timeout=30;
+
+    - conn_id: sqlserver_saurus_amavia
+      conn_type: odbc
+      conn_extra:
+        odbc_connect: >
+          Driver={ODBC Driver 17 for SQL Server};
+          Server=tcp:191.234.202.14,14333;
+          Database=dbsaurus_amavia;
+          UID=touti.dados2;
+          PWD=Tout1@dados2;
+          Encrypt=no;
+          TrustServerCertificate=yes;
+          Connection Timeout=30;
+
+    - conn_id: sqlserver_saurus_yescosmetics
+      conn_type: odbc
+      conn_extra:
+        odbc_connect: >
+          Driver={ODBC Driver 17 for SQL Server};
+          Server=tcp:191.234.202.14,14333;
+          Database=dbsaurus_yescosmetics;
+          UID=touti.dados2;
+          PWD=Tout1@dados2;
+          Encrypt=no;
+          TrustServerCertificate=yes;
+          Connection Timeout=30;
+
+    - conn_id: postgres_elt_bronze
+      conn_type: postgres
+      conn_host: 192.168.14.10
+      conn_schema: postgres
+      conn_login: dados.touti
+      conn_password: Touti
+      conn_port: 5433
+
+    - conn_id: postgres_touti
+      conn_type: postgres
+      conn_host: 192.168.14.10
+      conn_schema: postgres
+      conn_login: dados.touti
+      conn_password: Touti
+      conn_port: 5433
+
+    - conn_id: postgres_amavia_lucas
+      conn_type: postgres
+      conn_host: 192.168.14.10
+      conn_schema: amavia_db
+      conn_login: dados.touti
+      conn_password: Touti
+      conn_port: 5433
+
+    - conn_id: postgres_yes_lucas
+      conn_type: postgres
+      conn_host: 192.168.14.10
+      conn_schema: yes_db
+      conn_login: dados.touti
+      conn_password: Touti
+      conn_port: 5433  
+
+    - conn_id: postgres_amavia
+      conn_type: postgres
+      conn_host: 192.168.14.10
+      conn_schema: postgres_amavia
+      conn_login: dados.touti
+      conn_password: Touti
+      conn_port: 5433
+
+    - conn_id: postgres_yes
+      conn_type: postgres
+      conn_host: 192.168.14.10
+      conn_schema: postgres_yes
+      conn_login: dados.touti
+      conn_password: Touti
+      conn_port: 5433

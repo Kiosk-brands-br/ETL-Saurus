@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: elt_bronze
+    schema: elt_bronze
+    tables:
+      - name: relfatos_raw
+      - name: produtos_raw
+      - name: produto_marcas_raw
+      - name: produto_subcategorias_raw
+      - name: produto_categorias_raw
+      - name: unidades_raw
+
+  - name: elt_silver
+    schema: elt_silver
+    tables:
+      - name: dim_unidades
+        description: "Dimensão de unidades criada/atualizada via Airflow (snapshot current)"
+      - name: silverfatosaurus
+        description: "Fato de vendas (silver) criada/atualizada via pipeline silver"

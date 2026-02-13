@@ -1,0 +1,10 @@
+apache-airflow-providers-odbc>=4.5.0,<5.0.0
+apache-airflow-providers-postgres
+
+pyodbc>=5.0.1
+pandas
+python-dotenv
+openpyxl
+psycopg2-binary
+dbt-core==1.11.2
+dbt-postgres==1.10.0
